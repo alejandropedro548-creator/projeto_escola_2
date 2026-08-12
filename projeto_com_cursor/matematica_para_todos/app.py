@@ -177,7 +177,7 @@ def render_home():
         <div class="welcome-card">
             <p>
                 Bem-vindo(a)! Este jogo foi criado para ser divertido e acessível
-                para todos, incluindo pessoas com daltonismo. Responda 10 questões
+                para todos, Nosso aplicativo é um jogo matemático inclusivo que oferece recursos de acessibilidade para pessoas com baixa visão e daltonismo, além de feedback multimodal para ampliar a acessibilidade. Responda 10 questões
                 matemáticas, acumule pontos e teste seus conhecimentos!
             </p>
             <p>
