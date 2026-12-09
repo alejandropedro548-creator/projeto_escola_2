@@ -1,6 +1,6 @@
 # Matemática para Todos
 
-O **Matemática para Todos** é um jogo educativo de matemática feito com carinho para apoiar a aprendizagem de estudantes autistas e de estudantes com dificuldade na visão. O projeto foi desenvolvido para ser utilizado pela escola nas aulas de **AE**, com uma interface simples, acolhedora e pensada para que mais estudantes consigam participar das atividades de matemática.
+O **Matemática para Todos** é um jogo educativo de matemática feito com carinho para apoiar a aprendizagem de estudantes daltônicos e de estudantes com dificuldade na visão. O projeto foi desenvolvido para ser utilizado pela escola nas aulas de **AE**, com uma interface simples, acolhedora e pensada para que mais estudantes consigam participar das atividades de matemática.
 
 ## Proposta de inclusão
 
